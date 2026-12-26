@@ -13,14 +13,14 @@ export default function App() {
         <a href="#contact" className="rounded-full border border-gray-400 px-5 py-2">Contact us</a>
       </header>
 
-      <main>
+      <main id="main" tabIndex="-1">
         <section className="bg-gradient-to-bl from-blue-100 via-white to-white px-5 py-14 text-center">
           <h1 className="mx-auto mb-4 max-w-3xl text-3xl font-semibold md:text-5xl">
             Elevate <span className="text-brand">Real Estate Success</span> with Osumare's Digital Expertise
           </h1>
           <p className="mb-6 text-gray-600">Tailored Solutions for Thriving in the Digital Real Estate Landscape</p>
           <Button href="#contact">Get started</Button>
-         <img src="/images/hero.webp" alt="House with a We Need Marketing sign" width="1400" height="994" fetchpriority="high" className="mx-auto mt-10 h-auto w-full max-w-3xl" />
+         <img src="/images/hero.webp" srcSet="/images/hero-small.webp 700w, /images/hero.webp 1400w" sizes="(max-width: 768px) 100vw, 768px" alt="House with a We Need Marketing sign" width="1400" height="994" fetchPriority="high" className="mx-auto mt-10 h-auto w-full max-w-3xl" />
         </section>
 
         <Section title="Real Estate-Focused Digital Mastery">
