@@ -20,7 +20,7 @@ export default function App() {
           </h1>
           <p className="mb-6 text-gray-600">Tailored Solutions for Thriving in the Digital Real Estate Landscape</p>
           <Button href="#contact">Get started</Button>
-          <Img eager name="hero" width="1400" height="994" alt="House with a We Need Marketing sign" className="mx-auto mt-10 max-w-3xl" />
+         <img src="/images/hero.webp" alt="House with a We Need Marketing sign" width="1400" height="994" fetchpriority="high" className="mx-auto mt-10 h-auto w-full max-w-3xl" />
         </section>
 
         <Section title="Real Estate-Focused Digital Mastery">
