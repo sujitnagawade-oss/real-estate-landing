@@ -1,5 +1,6 @@
 import { Img, Button, Section, Features } from './ui'
 import { offerings, landscape, inquiries, expertise } from './data'
+import MoreSections from './MoreSections'
 
 export default function App() {
   return (
@@ -77,6 +78,8 @@ export default function App() {
         <Section title="Our Expertise in Action">
           <Features items={expertise} />
         </Section>
+
+        <MoreSections />
       </main>
     </div>
   )
