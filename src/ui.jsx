@@ -9,11 +9,24 @@ export const Button = ({ children, href }) => (
   </a>
 )
 
-export const Section = ({ title, soft, id, children }) => (
+export const Section = ({ title, subtitle, soft, id, children }) => (
   <section id={id} className={`px-5 py-14 ${soft ? 'bg-soft' : ''}`}>
     <div className="mx-auto max-w-6xl">
-      <h2 className="mb-8 text-center text-2xl font-semibold md:text-3xl">{title}</h2>
-      {children}
+      <h2 className="mb-3 text-center text-2xl font-semibold md:text-3xl">{title}</h2>
+      {subtitle && <p className="text-center text-gray-600">{subtitle}</p>}
+      <div className="mt-8">{children}</div>
     </div>
   </section>
+)
+
+export const Features = ({ items }) => (
+  <ul className="grid gap-10 text-center sm:grid-cols-2">
+    {items.map((item) => (
+      <li key={item.title}>
+        <img src={`/images/${item.icon}.webp`} alt="" loading="lazy" className="mx-auto mb-4 size-20 rounded-full bg-soft object-contain p-4" />
+        <h3 className="mb-2 font-semibold">{item.title}</h3>
+        <p className="mx-auto max-w-md text-gray-600">{item.text}</p>
+      </li>
+    ))}
+  </ul>
 )
