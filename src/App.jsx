@@ -1,6 +1,8 @@
 import { Img, Button, Section, Features } from './ui'
 import { offerings, landscape, inquiries, expertise } from './data'
 import MoreSections from './MoreSections'
+import Contact from './Contact'
+import Footer from './Footer'
 
 export default function App() {
   return (
@@ -80,7 +82,9 @@ export default function App() {
         </Section>
 
         <MoreSections />
+        <Contact />
       </main>
+      <Footer />
     </div>
   )
 }
