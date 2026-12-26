@@ -5,3 +5,11 @@
   --color-ink: #1f2937;
   --color-soft: #f8f9fa;
 }
+body { font-family: 'Open Sans', sans-serif; }
+h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+html { scroll-behavior: smooth; }
+:focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

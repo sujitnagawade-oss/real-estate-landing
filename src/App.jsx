@@ -7,6 +7,7 @@ import Footer from './Footer'
 export default function App() {
   return (
     <div className="text-ink">
+        <a href="#main" className="sr-only focus:not-sr-only">Skip to content</a>
       <header className="mx-auto flex max-w-6xl items-center justify-between p-5">
         <img src="/images/logo.webp" alt="Osumare" className="h-12 w-auto" />
         <a href="#contact" className="rounded-full border border-gray-400 px-5 py-2">Contact us</a>
